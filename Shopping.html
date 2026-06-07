@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>ABC Fitness</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    </head>
+    
+
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    
+
+    
+
+        <header class="header">
+         <img src="images/Logos/Logo_EnduranceWhite.png" width="50px" height="50px" alt="ABC Fitness Logo">
+   
+        <h1>
+        ABC Fitness
+        </h1>
+        <img src="images/Logos/Logo_EnduranceWhite.png" width="50px" height="50px" alt="ABC Fitness Logo">
+        </header>
+    <div class="navi">
+        
+        
+    <div class="navbar">
+        
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Shopping.html">Shopping</a></li>
+            <li><a href="Classes.html">Classes</a></li>
+            <li><a href="AboutUs.html">About Us</a></li>
+        </ul>
+        
+        <div class="cart_container" id="cartItems"> 
+        <div class="cart"  id="cart" onclick="displayCart()">
+            
+            <div id="cartDisplay">
+            </div> <!--display for shopping cart items-->
+            
+            <i class="bi bi-cart"></i> <!--adds the shopping icon-->
+            <div id="cartPrice"></div>
+            <div class="cartAmount" id="cartTotal">0</div>
+        </div>
+        
+        </div>
+        
+    </div>
+    </div>
+   
+<div id="body">
+
+    <body>
+        <div class="advertisement">
+            <div class="advertisement_img"> 
+                <img src="images/Sessions/ABC Fitness Studio Gallery Images/Client2_IndividualKickboxing.png">
+            </div>
+            <div class="fitness_gear_header">
+            
+            <h2>ABC Fitness Gear</h2>
+           
+            
+                <h3>Why Shop with ABC Fitness?</h3>
+            <div class="shop_reason1">    
+                <p>“ABC Fitness products are designed to support your goals both inside and outside the gym, helping you maximize every workout and recovery. When you invest in our products, you’re investing in real results.<br><b>Jan Smith (Member since 2009)</b>”</p>
+            </div>
+            <div class="shop_reason2">    
+                <p>From performance supplements to recovery essentials, ABC Fitness offers high-quality products that elevate your fitness journey. Everything we provide is built to help you feel stronger, faster, and more confident.<br><b>Bill Tuggle (Member since 2018)</b>”</p>
+            </div>   
+            </div>
+
+        </div>
+        
+        <div class = "shopping_items" id = "prod">
+        
+
+
+        </div>
+        
+       
+        <script src="main.js" defer></script>
+        
+    </body>
+
+<footer>
+        <div class="footer_container">
+            <div class="footer_content1">
+                <h2>About Us</h2>
+                <h3>ABC FITNESS</h3>
+                <p><b>HOURS OF OPERATION</style></b></p>
+                <p>Monday - Friday: 4:00 a.m. to 11:00 p.m.<br>
+                Saturday - Sunday: 6:00 p.m. to 10:00 p.m.</p>
+                
+
+            </div>
+            <div class="footer_content2">
+                <div class="footer_content2_head">
+            <h2>Quick Links</h2>
+                </div></div>
+            <div class="footer_links">
+                
+            <a href="Home.html">Home</a>
+            <a href="Classes.html">Classes</a>
+            <a href="Shopping.html">Shopping</a>
+            <a href="AboutUs.html">About Us</a>
+            </div>
+            </div>
+           
+            <div class="footer_content3">
+                
+                <h2>Follow Us</h2>
+                <div class="abc_socials">
+                    <a href="https://www.instagram.com">
+                    <img src="images/Logos/instagram.png" alt="Instagram" title="Instagram" height="40px" width="40px">
+                    </a>
+                </div>
+                <div class="abc_socials">
+                    <a href="https://www.youtube.com">
+                    <img src="images/Logos/youtube.png" alt="YouTube" title="YouTube" height="50px" width="50px">
+                    </a>
+                </div>
+                <div class="abc_socials">
+                    <a href="https://www.facebook.com">
+                    <img src="images/Logos/facebook.png" alt="Facebook" title="Facebook" height="50px" width="50px">
+                    </a>
+                </div>
+            </div>
+           
+        </div>
+
+
+    </footer>
+    <div class="subscribe_holder">
+     <div class="subscribe" id="subscription">
+                <form class="subscribeForm" onsubmit="subscribeUser(event)">
+                    <label for="email" >Subscribe for More Information</label>
+                    <br>
+                    <input type="email" id="email_address" class="subscriber_email" required placeholder="Please Subscribe by Providing Your Email" >
+                    <br>
+                    <button id="button_submit">Subscribe</button>
+                    </form>
+            </div>
+            </div>
+    </div>
